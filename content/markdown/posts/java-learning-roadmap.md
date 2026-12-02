@@ -19,8 +19,8 @@ _Liste mise à jour en fonction de l'avancement._
 L'idée de cette étape est de suivre de la documentation afin de se familiariser avec les concepts et d'avoir à terme une vue générale de l'ensemble des APIs proposées par le langage. J'en profite pour manipuler via des [exercices](https://github.com/tjnvr/java-learning). Je me sers principalement de ces trois sites pour identifier la liste des sujets à creuser :
 
 - [Oracle - The Java™ Tutorials](https://docs.oracle.com/javase/tutorial/)[^2]
-- [Baeldung - Get Started with Java](https://www.baeldung.com/get-started-with-java-series)
 - [Dev Java - General Tutorials](https://dev.java/learn/)
+- [Baeldung - Get Started with Java](https://www.baeldung.com/get-started-with-java-series)
 
 #### Liste des notions avec les ressources utilisées
 
@@ -35,15 +35,20 @@ L'idée de cette étape est de suivre de la documentation afin de se familiarise
 - [x] [Exceptions](https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html)
 - [x] [Basic I/O](https://docs.oracle.com/javase/tutorial/essential/io/index.html)
 - [x] [Concurrency](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html)
+- [ ] [Virtual Threads](https://dev.java/learn/api/virtual-threads/)
 - [ ] Les CompletableFutures
   - [ ] [Java CompletableFuture Tutorial with Runnable Examples](https://www.callicoder.com/java-8-completablefuture-tutorial/)
   - [ ] [Guide To CompletableFuture](https://www.baeldung.com/java-completablefuture)
 - [x] [The Platform Environment](https://docs.oracle.com/javase/tutorial/essential/environment/index.html)
-- [ ] [Collections](https://docs.oracle.com/javase/tutorial/collections/index.html)
-- [ ] [Date Time](https://docs.oracle.com/javase/tutorial/datetime/index.html)
-- [ ] [Packaging Programs in JAR Files](https://docs.oracle.com/javase/tutorial/deployment/jar/index.html)
+- [ ] Collections and Streams
+  - [x] [The Collections Framework](https://dev.java/learn/api/collections-and-streams/collections-framework/)
+  - [ ] [The Stream API](https://dev.java/learn/api/collections-and-streams/streams/)
+- [ ] [The Date Time API](https://dev.java/learn/api/date-time-regex/date-time/)
+- [ ] [Reflection and Method Handles](https://dev.java/learn/api/reflection-method-handles/)
+- [ ] [The Core JDK Tools](https://dev.java/learn/jvm/core-tools/)
+- [ ] [JFR, Monitoring and Troubleshooting](https://dev.java/learn/jvm/monitoring-troubleshooting/)
+- [ ] [JVM Memory Management and Garbage Collectors](https://dev.java/learn/jvm/tool/garbage-collection/)
 - [ ] [Custom Networking](https://docs.oracle.com/javase/tutorial/networking/TOC.html)
-- [ ] [The Reflection API](https://docs.oracle.com/javase/tutorial/reflect/index.html)
 - [ ] [JUnit User Guide](https://docs.junit.org/6.1.3/overview.html)
 - [ ] [Apache Maven Tutorial](https://www.baeldung.com/maven)
 
